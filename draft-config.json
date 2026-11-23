@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated": "2026-11-16T19:36:37.623Z",
+  "updated": "2026-11-23T16:53:18.438Z",
   "teams": [
     {
       "abbr": "CIN",
@@ -22,27 +22,8 @@
       ]
     },
     {
-      "abbr": "ARI",
-      "order": 2,
-      "needs": [
-        "WR",
-        "OG",
-        "SS",
-        "TE"
-      ],
-      "owners": [
-        "ARI",
-        "ARI",
-        "CHI",
-        "ARI",
-        "NYJ",
-        "CLE",
-        "ARI"
-      ]
-    },
-    {
       "abbr": "SF",
-      "order": 3,
+      "order": 2,
       "needs": [
         "CB",
         "SS",
@@ -57,6 +38,25 @@
         "KC",
         "SF",
         "SF"
+      ]
+    },
+    {
+      "abbr": "ARI",
+      "order": 3,
+      "needs": [
+        "WR",
+        "OG",
+        "SS",
+        "TE"
+      ],
+      "owners": [
+        "ARI",
+        "ARI",
+        "CHI",
+        "ARI",
+        "NYJ",
+        "CLE",
+        "ARI"
       ]
     },
     {
@@ -99,28 +99,8 @@
       ]
     },
     {
-      "abbr": "SEA",
-      "order": 6,
-      "needs": [
-        "OG",
-        "CB",
-        "QB",
-        "WR",
-        "OT"
-      ],
-      "owners": [
-        "SEA",
-        "SEA",
-        "SEA",
-        "SEA",
-        "SEA",
-        "SEA",
-        "SEA"
-      ]
-    },
-    {
       "abbr": "IND",
-      "order": 7,
+      "order": 6,
       "needs": [
         "QB",
         "OT",
@@ -140,27 +120,28 @@
       ]
     },
     {
-      "abbr": "NYJ",
-      "order": 8,
+      "abbr": "SEA",
+      "order": 7,
       "needs": [
-        "ILB",
-        "DE",
-        "C",
-        "OG"
+        "OG",
+        "CB",
+        "QB",
+        "WR",
+        "OT"
       ],
       "owners": [
-        "BAL",
-        "ARI",
-        "ARI",
-        "BAL",
-        "NYJ",
-        "HOU",
+        "SEA",
+        "SEA",
+        "SEA",
+        "SEA",
+        "SEA",
+        "SEA",
         "SEA"
       ]
     },
     {
       "abbr": "DAL",
-      "order": 9,
+      "order": 8,
       "needs": [
         "TE",
         "OG",
@@ -179,47 +160,27 @@
       ]
     },
     {
-      "abbr": "PIT",
-      "order": 10,
+      "abbr": "NYJ",
+      "order": 9,
       "needs": [
-        "DT",
+        "ILB",
+        "DE",
         "C",
-        "WR",
-        "OLB"
+        "OG"
       ],
       "owners": [
-        "PIT",
-        "PIT",
-        "PIT",
-        "ATL",
-        "PIT",
-        "PIT",
-        "PIT"
-      ]
-    },
-    {
-      "abbr": "LV",
-      "order": 11,
-      "needs": [
-        "QB",
-        "OLB",
-        "WR",
-        "CB",
-        "C"
-      ],
-      "owners": [
-        "LV",
-        "LV",
-        "LV",
-        "LV",
-        "LV",
-        "LV",
-        "LV"
+        "BAL",
+        "ARI",
+        "ARI",
+        "BAL",
+        "NYJ",
+        "HOU",
+        "SEA"
       ]
     },
     {
       "abbr": "NYG",
-      "order": 12,
+      "order": 10,
       "needs": [
         "QB",
         "DE",
@@ -238,7 +199,7 @@
     },
     {
       "abbr": "NE",
-      "order": 13,
+      "order": 11,
       "needs": [
         "OT",
         "OLB",
@@ -257,8 +218,28 @@
       ]
     },
     {
+      "abbr": "LV",
+      "order": 12,
+      "needs": [
+        "QB",
+        "OLB",
+        "WR",
+        "CB",
+        "C"
+      ],
+      "owners": [
+        "LV",
+        "LV",
+        "LV",
+        "LV",
+        "LV",
+        "LV",
+        "LV"
+      ]
+    },
+    {
       "abbr": "HOU",
-      "order": 14,
+      "order": 13,
       "needs": [
         "CB",
         "OG",
@@ -273,6 +254,25 @@
         "HOU",
         "HOU",
         "DEN"
+      ]
+    },
+    {
+      "abbr": "PIT",
+      "order": 14,
+      "needs": [
+        "DT",
+        "C",
+        "WR",
+        "OLB"
+      ],
+      "owners": [
+        "PIT",
+        "PIT",
+        "PIT",
+        "ATL",
+        "PIT",
+        "PIT",
+        "PIT"
       ]
     },
     {
@@ -334,8 +334,27 @@
       ]
     },
     {
-      "abbr": "NO",
+      "abbr": "DET",
       "order": 18,
+      "needs": [
+        "DT",
+        "OT",
+        "DE",
+        "TE"
+      ],
+      "owners": [
+        "DET",
+        "DET",
+        "DET",
+        "DET",
+        "DET",
+        "DET",
+        "DET"
+      ]
+    },
+    {
+      "abbr": "NO",
+      "order": 19,
       "needs": [
         "CB",
         "ILB",
@@ -354,7 +373,7 @@
     },
     {
       "abbr": "BUF",
-      "order": 19,
+      "order": 20,
       "needs": [
         "FS",
         "WR",
@@ -372,46 +391,8 @@
       ]
     },
     {
-      "abbr": "DET",
-      "order": 20,
-      "needs": [
-        "DT",
-        "OT",
-        "DE",
-        "TE"
-      ],
-      "owners": [
-        "DET",
-        "DET",
-        "DET",
-        "DET",
-        "DET",
-        "DET",
-        "DET"
-      ]
-    },
-    {
-      "abbr": "GB",
-      "order": 21,
-      "needs": [
-        "QB",
-        "DE",
-        "RB",
-        "DT"
-      ],
-      "owners": [
-        "GB",
-        "GB",
-        "GB",
-        "GB",
-        "GB",
-        "GB",
-        "GB"
-      ]
-    },
-    {
       "abbr": "TEN",
-      "order": 22,
+      "order": 21,
       "needs": [
         "OLB",
         "WR",
@@ -427,6 +408,25 @@
         "TEN",
         "TEN",
         "TEN"
+      ]
+    },
+    {
+      "abbr": "GB",
+      "order": 22,
+      "needs": [
+        "QB",
+        "DE",
+        "RB",
+        "DT"
+      ],
+      "owners": [
+        "GB",
+        "GB",
+        "GB",
+        "GB",
+        "GB",
+        "GB",
+        "GB"
       ]
     },
     {
