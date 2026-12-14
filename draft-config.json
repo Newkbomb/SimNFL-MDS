@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated": "2026-12-06T23:32:22.584Z",
+  "updated": "2026-12-14T06:01:43.848Z",
   "teams": [
     {
       "abbr": "CIN",
@@ -80,24 +80,22 @@
       ]
     },
     {
-      "abbr": "IND",
+      "abbr": "CLE",
       "order": 5,
       "needs": [
-        "QB",
+        "SS",
         "OT",
-        "DT",
-        "C",
-        "FS",
+        "RB",
         "CB"
       ],
       "owners": [
-        "IND",
-        "IND",
-        "HOU",
-        "IND",
-        "BUF",
+        "CLE",
+        "NYG",
         "NYJ",
-        "WAS"
+        "CLE",
+        "CLE",
+        "CLE",
+        "CLE"
       ]
     },
     {
@@ -121,85 +119,29 @@
       ]
     },
     {
-      "abbr": "CLE",
+      "abbr": "IND",
       "order": 7,
       "needs": [
-        "SS",
+        "QB",
         "OT",
-        "RB",
+        "DT",
+        "C",
+        "FS",
         "CB"
       ],
       "owners": [
-        "CLE",
-        "NYG",
-        "NYJ",
-        "CLE",
-        "CLE",
-        "CLE",
-        "CLE"
-      ]
-    },
-    {
-      "abbr": "DAL",
-      "order": 8,
-      "needs": [
-        "TE",
-        "OG",
-        "OLB",
-        "WR",
-        "QB"
-      ],
-      "owners": [
-        "CIN",
-        "DAL",
-        "DAL",
-        "LV",
-        "DAL",
-        "DAL",
-        "DAL"
-      ]
-    },
-    {
-      "abbr": "PIT",
-      "order": 9,
-      "needs": [
-        "DT",
-        "C",
-        "WR",
-        "OLB"
-      ],
-      "owners": [
-        "PIT",
-        "PIT",
-        "PIT",
-        "ATL",
-        "PIT",
-        "PIT",
-        "PIT"
-      ]
-    },
-    {
-      "abbr": "NYJ",
-      "order": 10,
-      "needs": [
-        "ILB",
-        "DE",
-        "C",
-        "OG"
-      ],
-      "owners": [
-        "BAL",
-        "ARI",
-        "ARI",
-        "BAL",
-        "NYJ",
+        "IND",
+        "IND",
         "HOU",
-        "SEA"
+        "IND",
+        "BUF",
+        "NYJ",
+        "WAS"
       ]
     },
     {
       "abbr": "NE",
-      "order": 11,
+      "order": 8,
       "needs": [
         "OT",
         "OLB",
@@ -219,7 +161,7 @@
     },
     {
       "abbr": "HOU",
-      "order": 12,
+      "order": 9,
       "needs": [
         "CB",
         "OG",
@@ -238,7 +180,7 @@
     },
     {
       "abbr": "LV",
-      "order": 13,
+      "order": 10,
       "needs": [
         "QB",
         "OLB",
@@ -257,8 +199,28 @@
       ]
     },
     {
+      "abbr": "DAL",
+      "order": 11,
+      "needs": [
+        "TE",
+        "OG",
+        "OLB",
+        "WR",
+        "QB"
+      ],
+      "owners": [
+        "CIN",
+        "DAL",
+        "DAL",
+        "LV",
+        "DAL",
+        "DAL",
+        "DAL"
+      ]
+    },
+    {
       "abbr": "CHI",
-      "order": 14,
+      "order": 12,
       "needs": [
         "QB",
         "CB",
@@ -277,7 +239,7 @@
     },
     {
       "abbr": "NYG",
-      "order": 15,
+      "order": 13,
       "needs": [
         "QB",
         "DE",
@@ -292,6 +254,44 @@
         "LV",
         "NYG",
         "NYG"
+      ]
+    },
+    {
+      "abbr": "PIT",
+      "order": 14,
+      "needs": [
+        "DT",
+        "C",
+        "WR",
+        "OLB"
+      ],
+      "owners": [
+        "PIT",
+        "PIT",
+        "PIT",
+        "ATL",
+        "PIT",
+        "PIT",
+        "PIT"
+      ]
+    },
+    {
+      "abbr": "NYJ",
+      "order": 15,
+      "needs": [
+        "ILB",
+        "DE",
+        "C",
+        "OG"
+      ],
+      "owners": [
+        "BAL",
+        "ARI",
+        "ARI",
+        "BAL",
+        "NYJ",
+        "HOU",
+        "SEA"
       ]
     },
     {
@@ -334,27 +334,8 @@
       ]
     },
     {
-      "abbr": "DET",
-      "order": 18,
-      "needs": [
-        "DT",
-        "OT",
-        "DE",
-        "TE"
-      ],
-      "owners": [
-        "DET",
-        "DET",
-        "DET",
-        "DET",
-        "DET",
-        "DET",
-        "DET"
-      ]
-    },
-    {
       "abbr": "NO",
-      "order": 19,
+      "order": 18,
       "needs": [
         "CB",
         "ILB",
@@ -369,6 +350,25 @@
         "NO",
         "NO",
         "NO"
+      ]
+    },
+    {
+      "abbr": "DET",
+      "order": 19,
+      "needs": [
+        "DT",
+        "OT",
+        "DE",
+        "TE"
+      ],
+      "owners": [
+        "DET",
+        "DET",
+        "DET",
+        "DET",
+        "DET",
+        "DET",
+        "DET"
       ]
     },
     {
